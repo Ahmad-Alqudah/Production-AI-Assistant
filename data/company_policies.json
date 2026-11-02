@@ -1,0 +1,22 @@
+[
+  {
+    "id": "POL-001",
+    "title": "Refund Policy",
+    "content": "Customers can request a refund within 14 days of purchase. A refund requires proof of purchase. Approved refunds are processed within 5 business days."
+  },
+  {
+    "id": "POL-002",
+    "title": "Password Reset Policy",
+    "content": "Customers can reset their passwords using the account recovery page. Identity verification is required before support staff can manually reset an account password."
+  },
+  {
+    "id": "POL-003",
+    "title": "Technical Support Policy",
+    "content": "Technical support is available Monday through Friday, from 9 AM to 5 PM. Critical service outages are escalated to the engineering team."
+  },
+  {
+    "id": "POL-004",
+    "title": "Data Privacy Policy",
+    "content": "Customer personal information must not be shared with unauthorized parties. Requests to delete personal data must be reviewed by the privacy team."
+  }
+]

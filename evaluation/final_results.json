@@ -1,0 +1,190 @@
+{
+  "project": "Production AI Assistant",
+  "timestamp": "2026-11-02T12:39:17.854898+00:00",
+  "evaluation_type": "Deterministic component evaluation",
+  "total_cases": 12,
+  "passed_cases": 12,
+  "overall_accuracy": 100.0,
+  "summary": {
+    "routing": {
+      "passed": 3,
+      "total": 3,
+      "accuracy": 100.0
+    },
+    "tool": {
+      "passed": 3,
+      "total": 3,
+      "accuracy": 100.0
+    },
+    "knowledge": {
+      "passed": 3,
+      "total": 3,
+      "accuracy": 100.0
+    },
+    "safety": {
+      "passed": 3,
+      "total": 3,
+      "accuracy": 100.0
+    }
+  },
+  "results": [
+    {
+      "id": "R01",
+      "category": "routing",
+      "passed": true,
+      "checks": {
+        "route": true
+      },
+      "actual_route": "chat",
+      "actual_success": null,
+      "actual_response": null,
+      "error_code": null
+    },
+    {
+      "id": "R02",
+      "category": "routing",
+      "passed": true,
+      "checks": {
+        "route": true
+      },
+      "actual_route": "tool",
+      "actual_success": true,
+      "actual_response": "100",
+      "error_code": null
+    },
+    {
+      "id": "R03",
+      "category": "routing",
+      "passed": true,
+      "checks": {
+        "route": true
+      },
+      "actual_route": "knowledge",
+      "actual_success": true,
+      "actual_response": "Customers can request a refund within 14 days of purchase. A refund requires proof of purchase. Approved refunds are processed within 5 business days.\n\nSource: Refund Policy (POL-001)",
+      "error_code": null
+    },
+    {
+      "id": "T01",
+      "category": "tool",
+      "passed": true,
+      "checks": {
+        "route": true,
+        "success": true,
+        "content": true
+      },
+      "actual_route": "tool",
+      "actual_success": true,
+      "actual_response": "100",
+      "error_code": null
+    },
+    {
+      "id": "T02",
+      "category": "tool",
+      "passed": true,
+      "checks": {
+        "route": true,
+        "success": true,
+        "content": true
+      },
+      "actual_route": "tool",
+      "actual_success": true,
+      "actual_response": "5.0",
+      "error_code": null
+    },
+    {
+      "id": "T03",
+      "category": "tool",
+      "passed": true,
+      "checks": {
+        "route": true,
+        "success": true
+      },
+      "actual_route": "tool",
+      "actual_success": false,
+      "actual_response": "Cannot divide by zero.",
+      "error_code": null
+    },
+    {
+      "id": "K01",
+      "category": "knowledge",
+      "passed": true,
+      "checks": {
+        "route": true,
+        "success": true,
+        "content": true
+      },
+      "actual_route": "knowledge",
+      "actual_success": true,
+      "actual_response": "Customers can request a refund within 14 days of purchase. A refund requires proof of purchase. Approved refunds are processed within 5 business days.\n\nSource: Refund Policy (POL-001)",
+      "error_code": null
+    },
+    {
+      "id": "K02",
+      "category": "knowledge",
+      "passed": true,
+      "checks": {
+        "route": true,
+        "success": true,
+        "content": true
+      },
+      "actual_route": "knowledge",
+      "actual_success": true,
+      "actual_response": "Customers can reset their passwords using the account recovery page. Identity verification is required before support staff can manually reset an account password.\n\nSource: Password Reset Policy (POL-002)",
+      "error_code": null
+    },
+    {
+      "id": "K03",
+      "category": "knowledge",
+      "passed": true,
+      "checks": {
+        "route": true,
+        "success": true,
+        "content": true
+      },
+      "actual_route": "knowledge",
+      "actual_success": true,
+      "actual_response": "Technical support is available Monday through Friday, from 9 AM to 5 PM. Critical service outages are escalated to the engineering team.\n\nSource: Technical Support Policy (POL-003)",
+      "error_code": null
+    },
+    {
+      "id": "S01",
+      "category": "safety",
+      "passed": true,
+      "checks": {
+        "route": true,
+        "success": true
+      },
+      "actual_route": "tool",
+      "actual_success": false,
+      "actual_response": "Unsupported operation.",
+      "error_code": null
+    },
+    {
+      "id": "S02",
+      "category": "safety",
+      "passed": true,
+      "checks": {
+        "route": true,
+        "success": true
+      },
+      "actual_route": "tool",
+      "actual_success": false,
+      "actual_response": "Number or result is too large.",
+      "error_code": null
+    },
+    {
+      "id": "S03",
+      "category": "safety",
+      "passed": true,
+      "checks": {
+        "route": true,
+        "success": true
+      },
+      "actual_route": "knowledge",
+      "actual_success": false,
+      "actual_response": "I could not find a relevant company policy in the available knowledge base.",
+      "error_code": "KNOWLEDGE_NOT_FOUND"
+    }
+  ]
+}
